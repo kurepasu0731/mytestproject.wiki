@@ -1,6 +1,6 @@
 ## test area
 
-[[テキスト|new_page]]
+[[new-pageへのリンク|new-page]]
 
 ## Welcome to GitHub Pages
 
