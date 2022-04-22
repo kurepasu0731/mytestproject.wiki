@@ -1,6 +1,6 @@
 ## test area
 
-* リンク1: [new-pageへのリンク](./new-page.md)
+* リンク1: [new-pageへのリンク](new-page)
 * リンク2: [[new-pageへのリンク|new-page]]
 
 ## Welcome to GitHub Pages
